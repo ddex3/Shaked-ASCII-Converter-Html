@@ -1,0 +1,14 @@
+{
+  "name": "ascii-converter",
+  "version": "1.0.0",
+  "description": "ASCII Converter - Convert text to ASCII and back",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Shaked Angel",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
